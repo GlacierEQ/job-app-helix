@@ -85,8 +85,8 @@ def git_status(path: Path) -> dict[str, Any]:
 
 def run_pytest(path: Path) -> dict[str, Any]:
     tests_dir = path / "tests"
-    if not tests_dir.is_dir():
-        return {"skipped": True, "reason": "no tests directory"}
+    if not tests_dir.is_dir() or not any(tests_dir.rglob("*.py")):
+        return {"skipped": True, "reason": "no python tests"}
     try:
         result = subprocess.run(
             [sys.executable, "-m", "pytest", str(tests_dir), "-q"],
@@ -138,12 +138,14 @@ def run_node_tests(path: Path) -> dict[str, Any]:
     try:
         data = json.loads(pkg.read_text(encoding="utf-8"))
         scripts = data.get("scripts", {})
-        test_cmd = scripts.get("test") or scripts.get("test:unit")
-        if not test_cmd:
+        if scripts.get("test"):
+            npm_cmd = ["npm", "test"]
+        elif scripts.get("test:unit"):
+            npm_cmd = ["npm", "run", "test:unit"]
+        else:
             return {"skipped": True, "reason": "no test script in package.json"}
         result = subprocess.run(
-            test_cmd,
-            shell=True,
+            npm_cmd,
             capture_output=True,
             text=True,
             timeout=120,

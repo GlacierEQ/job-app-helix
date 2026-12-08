@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T09:39:43.482561+00:00",
+  "generated_at": "2026-12-08T11:49:44.906269+00:00",
   "control_plane": "job-app-helix",
   "manifest": "/root/workspace/projects/job-app-helix/manifests/portfolio_repositories.json",
   "projects_dir": "/root/workspace/projects",
   "total_local_projects": 6,
-  "passed": 2,
-  "failed": 4,
+  "passed": 6,
+  "failed": 0,
   "no_checks": 0,
   "results": [
     {
@@ -17,15 +17,8 @@
         "clean": false,
         "output": [
           "## main...origin/main",
-          " M PROJECT_MANIFEST.yaml",
-          " M README.md",
-          " M audits/INNOVATION_SCAFFOLD_BATCH_LATEST.md",
-          " M audits/innovation_scaffold_batch_latest.json",
-          " M docs/ASPEN_GROVE_POINTER_INDEX.json",
-          " M docs/COMPANY_ENGINEERING_MASTER_WORKLIST.csv",
-          " M docs/COMPANY_ENGINEERING_MASTER_WORKLIST.md",
-          " M docs/COMPANY_ENGINEERING_MASTER_WORKLIST.txt",
-          " M docs/COMPANY_INNOVATION_IMPACT_MATRIX.md"
+          " M reports/estate_crawl_verification.json",
+          " M scripts/crawl_verify_estate.py"
         ],
         "error": null
       },
@@ -33,7 +26,7 @@
         "skipped": false,
         "passed": true,
         "returncode": 0,
-        "summary": "..................................................                       [100%]",
+        "summary": ".....................................................                    [100%]",
         "error": null
       },
       "lint": {
@@ -57,8 +50,7 @@
       "git": {
         "clean": false,
         "output": [
-          "## main...origin/main",
-          " M src/adaptive_intelligence.py"
+          "## main...origin/main"
         ],
         "error": null
       },
@@ -66,21 +58,21 @@
         "skipped": false,
         "passed": true,
         "returncode": 0,
-        "summary": "1076 passed, 29 skipped, 8 subtests passed in 40.33s",
+        "summary": "1076 passed, 29 skipped, 8 subtests passed in 47.47s",
         "error": null
       },
       "lint": {
         "skipped": false,
-        "passed": false,
-        "returncode": 1,
-        "output": "I001 [*] Import block is un-sorted or un-formatted\n  --> src/apex_runtime_kernel.py:15:1\n   |\n13 |   Startup observer findings never veto kernel construction by themselves.\n14 |   \"\"\"\n15 | / from __future__ import annotations\n16 | |\n17 | | from dataclasses import dataclass, field\n18 | | from datetim",
+        "passed": true,
+        "returncode": 0,
+        "output": "All checks passed!",
         "error": null
       },
       "node_tests": {
         "skipped": true,
         "reason": "no package.json"
       },
-      "overall": "fail"
+      "overall": "pass"
     },
     {
       "name": "colossus-gateway",
@@ -90,9 +82,7 @@
       "git": {
         "clean": false,
         "output": [
-          "## main...origin/main",
-          " M machine/promotion_authority.json",
-          " M src/colossus_gateway/core.py"
+          "## main...origin/main"
         ],
         "error": null
       },
@@ -100,24 +90,24 @@
         "skipped": false,
         "passed": true,
         "returncode": 0,
-        "summary": "14 passed in 0.39s",
+        "summary": "14 passed in 0.55s",
         "error": null
       },
       "lint": {
         "skipped": false,
-        "passed": false,
-        "returncode": 1,
-        "output": "I001 [*] Import block is un-sorted or un-formatted\n --> src/energy/__init__.py:1:1\n  |\n1 | / from .powerflow import PowerflowModel, RackLoad, FeederState\n2 | | from .scenario_engine import EnergyScenarioEngine, ScenarioResult\n3 | | from .energy_connector import EnergyConnector\n  | |_________________",
+        "passed": true,
+        "returncode": 0,
+        "output": "All checks passed!",
         "error": null
       },
       "node_tests": {
         "skipped": false,
-        "passed": false,
-        "returncode": 127,
-        "summary": "/bin/sh: 1: vitest: not found",
-        "error": "/bin/sh: 1: vitest: not found"
+        "passed": true,
+        "returncode": 0,
+        "summary": "",
+        "error": "npm notice run colossus-gateway@2.1.2 test\nnpm notice run vitest run"
       },
-      "overall": "fail"
+      "overall": "pass"
     },
     {
       "name": "job-application",
@@ -127,8 +117,7 @@
       "git": {
         "clean": false,
         "output": [
-          "## main...origin/main",
-          " M machine/promotion_authority.json"
+          "## main...origin/main"
         ],
         "error": null
       },
@@ -136,7 +125,7 @@
         "skipped": false,
         "passed": true,
         "returncode": 0,
-        "summary": "46 passed in 0.37s",
+        "summary": "46 passed in 0.47s",
         "error": null
       },
       "lint": {
@@ -151,7 +140,7 @@
         "passed": true,
         "returncode": 0,
         "summary": "}",
-        "error": "npm notice run glaciereq-job-application-portfolio@0.1.0 test:evidence\nnpm notice run python3 -m unittest -v tests/test_workflow_evidence_manifest.py tests/test_workflow_evidence_freshness.py\ntest_main_derives_and_writes_manifest (tests.test_workflow_evidence_manifest.EvidenceManifestMainTests.test_main_derives_and_writes_manifest) ... ok\ntest_main_rejects_invalid_topology (tests.test_workflow_evidence_manifest.EvidenceManifestMainTests.test_main_rejects_invalid_topology) ... usage: python3 -m u"
+        "error": "npm notice run glaciereq-job-application-portfolio@0.1.0 test\nnpm notice run npm run test:evidence && npm run test:proof-lab && npm run test:experience && npm run test:role-fit && npm run test:atlas-generated && npm run test:frontend-audit && node scripts/validate-vercel-route-boundaries.mjs && python3 scripts/runner_verify.py && node --test deployment/vercel-source-bridge/design-proxy.test.js deployment/vercel-source-bridge/typography-proxy.test.js deployment/vercel-source-bridge/compiler-proxy"
       },
       "overall": "pass"
     },
@@ -168,11 +157,8 @@
         "error": null
       },
       "tests": {
-        "skipped": false,
-        "passed": false,
-        "returncode": 5,
-        "summary": "no tests ran in 0.04s",
-        "error": null
+        "skipped": true,
+        "reason": "no python tests"
       },
       "lint": {
         "skipped": false,
@@ -185,10 +171,10 @@
         "skipped": false,
         "passed": true,
         "returncode": 0,
-        "summary": "\u2139 duration_ms 8372.922977",
-        "error": null
+        "summary": "\u2139 duration_ms 9243.140385",
+        "error": "npm notice run test\nnpm notice run node --test tests/*.test.mjs"
       },
-      "overall": "fail"
+      "overall": "pass"
     },
     {
       "name": "xai-colossus-cooling-alpha",
@@ -198,30 +184,29 @@
       "git": {
         "clean": false,
         "output": [
-          "## master...origin/master",
-          " M src/promotion_authority.py"
+          "## master...origin/master"
         ],
         "error": null
       },
       "tests": {
         "skipped": false,
-        "passed": false,
-        "returncode": 1,
-        "summary": "5 failed, 81 passed in 2.32s",
+        "passed": true,
+        "returncode": 0,
+        "summary": "86 passed in 1.46s",
         "error": null
       },
       "lint": {
         "skipped": false,
-        "passed": false,
-        "returncode": 1,
-        "output": "EXE001 Shebang is present but file is not executable\n --> src/thermal_spec.py:1:1\n  |\n1 | #!/usr/bin/env python3\n  | ^^^^^^^^^^^^^^^^^^^^^^\n2 | \"\"\"Bounded steady-state cooling requirement model for local scenarios.\n  |\n\nI001 [*] Import block is un-sorted or un-formatted\n  --> src/thermal_spec.py:7:1",
+        "passed": true,
+        "returncode": 0,
+        "output": "All checks passed!",
         "error": null
       },
       "node_tests": {
         "skipped": true,
         "reason": "no package.json"
       },
-      "overall": "fail"
+      "overall": "pass"
     }
   ]
 }
