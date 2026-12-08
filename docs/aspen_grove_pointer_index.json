@@ -63,7 +63,7 @@
     {"id": "M6", "done": true, "what": "Reconciled -> unified 225; filled 11 gap records (all 66 helix children solidified)"},
     {"id": "M7", "open": true, "what": "Fold repo_excellence VERIFIED anchor into 228 as exemplar"},
     {"id": "M8", "open": true, "what": "Push unified 225 + records into GlacierEQ/job-app-helix (needs shell/git host)"},
-    {"id": "M9", "open": true, "what": "Run real tests on Tier-2 canonicals -> PARTIAL to VERIFIED (closes persistent_production_host_verified)"}
+    {"id": "M9", "open": true, "what": "Run real tests on Tier-2 mesh primaries -> PARTIAL to VERIFIED (closes persistent_production_host_verified)"}
   ],
   "evidence_tree_VERIFIED": [
     "AKOS (94/94 tests, run 30532339028, commit d00eb4a)",

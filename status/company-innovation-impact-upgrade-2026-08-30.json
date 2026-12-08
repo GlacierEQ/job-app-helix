@@ -514,9 +514,9 @@
       "next_frontier": "Add adversarial scenario generation, temporal authority decay, multi-party evidence binding, and deterministic recovery paths around Cluster Energy Admission."
     },
     {
-      "repository": "GlacierEQ/oracle-sovereign-data-boundary-gate",
+      "repository": "GlacierEQ/oracle-mesh-data-boundary-gate",
       "company": "Oracle",
-      "innovation": "Sovereign Data Boundary Gate",
+      "innovation": "Mesh Data Boundary Gate",
       "protected_prior_wave": false,
       "mutation": "impact_assurance_added_on_main",
       "near_term_value": 8.8,
@@ -528,7 +528,7 @@
       "cross_repo_compounding": 8.9,
       "design_impact_score": 8.189,
       "kind": "assurance-and-authority",
-      "next_frontier": "Add adversarial scenario generation, temporal authority decay, multi-party evidence binding, and deterministic recovery paths around Sovereign Data Boundary Gate."
+      "next_frontier": "Add adversarial scenario generation, temporal authority decay, multi-party evidence binding, and deterministic recovery paths around Mesh Data Boundary Gate."
     },
     {
       "repository": "GlacierEQ/palantir-object-authority-matrix",

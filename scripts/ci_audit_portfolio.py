@@ -28,7 +28,7 @@ WORKSPACE: Final = Path(
 
 
 def _resolve_repos_dir() -> Path:
-    """Portfolio repositories live under the canonical estate root.
+    """Portfolio repositories live under the mesh estate root.
 
     The historic in-repo ``repos/`` layout is kept only as the last resort.
     """

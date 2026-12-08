@@ -82,7 +82,7 @@
 [ ] GlacierEQ/openai-tool-authority-matrix | OpenAI | LIVE
 [ ] GlacierEQ/openai-reasoning-kv-sentinel | OpenAI / Codex | LIVE
 [ ] GlacierEQ/opera-neon-spatial-workspace | Opera | LIVE
-[ ] GlacierEQ/oracle-sovereign-data-boundary-gate | Oracle | LIVE
+[ ] GlacierEQ/oracle-mesh-data-boundary-gate | Oracle | LIVE
 [ ] GlacierEQ/palantir-action-lineage-graph | Palantir | LIVE
 [ ] GlacierEQ/palantir-object-authority-matrix | Palantir | LIVE
 [ ] GlacierEQ/palantir-ontology-writeback-ledger | Palantir | LIVE

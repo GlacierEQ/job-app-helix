@@ -152,7 +152,7 @@ A repo earns "Hard" status by changing a gate state and producing a receipt. A r
 | 3 | **GlacierEQ/pro-code** | GlacierEQ-core | 9 | Operator control surface; live receipt with capability + terminal/AKOS SHA bound | `VERIFIED` (scoped) |
 | 4 | **GlacierEQ/job-app-helix** | GlacierEQ-core | 9 | Public GitHub Pages deployment; remote push/pull release receipts | `VERIFIED` |
 | 5 | **GlacierEQ/the-tower-of-babel** | GlacierEQ-core | 8 | PR #16 merged; Spiral Engine gate success; merge commit `dea26612…` | `VERIFIED` |
-| 6 | **GlacierEQ/xai-colossus-cooling** | xAI/Colossus | 9 | 37 tests PASS; run `30895011833`; head `32208669d…` | `VERIFIED` (canonical) |
+| 6 | **GlacierEQ/xai-colossus-cooling** | xAI/Colossus | 9 | 37 tests PASS; run `30895011833`; head `32208669d…` | `VERIFIED` (mesh) |
 | 7 | **GlacierEQ/xai-colossus-servers** | xAI/Colossus | 8 | 20 tests PASS; run `30897116390`; head `4f3bbdc0…` | `VERIFIED` |
 | 8 | **GlacierEQ/xai-colossus-energy-omega** | xAI/Colossus | 8 | 3.6 MW deficit met by shedding 20.0 MW; run `30896081128` | `VERIFIED` |
 

@@ -3,9 +3,9 @@
   "family": "GlacierEQ-core",
   "kind": "core",
   "source_state": "core_wholes",
-  "innovation_summary": "APEX Stack \u2014 sovereign AI development infrastructure integrating GitHub, Notion, Vercel, Supabase, and Supermemory.ai, the integration hub composing the external services the APEX portfolio depends on. Marked foundation_whole and private, but the capability ledger and function map reference it as a tracked integration hub, so the composition surface exists even if not yet demonstrated end-to-end.",
+  "innovation_summary": "APEX Stack \u2014 mesh AI development infrastructure integrating GitHub, Notion, Vercel, Supabase, and Supermemory.ai, the integration hub composing the external services the APEX portfolio depends on. Marked foundation_whole and private, but the capability ledger and function map reference it as a tracked integration hub, so the composition surface exists even if not yet demonstrated end-to-end.",
   "evidence": [
-    "/tmp/monolith/catalog/library.json (entry name=apex-stack; domain=apex_cognitive_os; role=whole; status_detail=foundation_whole; desc='APEX Stack \u2014 GitHub + Notion + Vercel + Supabase + Supermemory.ai sovereign AI development infrastructure'; private=true)",
+    "/tmp/monolith/catalog/library.json (entry name=apex-stack; domain=apex_cognitive_os; role=whole; status_detail=foundation_whole; desc='APEX Stack \u2014 GitHub + Notion + Vercel + Supabase + Supermemory.ai mesh AI development infrastructure'; private=true)",
     "/tmp/monolith/catalog/HIERARCHICAL_FUNCTION_MAP.json (apex-stack cluster referenced within cognitive_os integration layers)",
     "/tmp/monolith/catalog/capabilities_3layer.json (integration-hub capability entries: GitHub/Notion/Vercel/Supabase/Supermemory wiring)"
   ],

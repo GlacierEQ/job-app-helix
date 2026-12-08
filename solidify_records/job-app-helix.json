@@ -3,7 +3,7 @@
   "family": "GlacierEQ-core",
   "kind": "core",
   "source_state": "core_wholes",
-  "innovation_summary": "Job-app double helix control plane \u2014 pistons, spirals, and a multi-star launch campaign; the orchestrating repository for the operator's job-application helix. It is VERIFIED by concrete release artifacts: a public GitHub Pages deployment, remote push/pull release receipts, a FINAL_FORM_MANIFEST naming the public site, and an INTEGRITY_MANIFEST binding the canonical source repository \u2014 concrete proof the control plane was built, released, and deployed, not merely described.",
+  "innovation_summary": "Job-app double helix control plane \u2014 pistons, spirals, and a multi-star launch campaign; the orchestrating repository for the operator's job-application helix. It is VERIFIED by concrete release artifacts: a public GitHub Pages deployment, remote push/pull release receipts, a FINAL_FORM_MANIFEST naming the public site, and an INTEGRITY_MANIFEST binding the mesh source repository \u2014 concrete proof the control plane was built, released, and deployed, not merely described.",
   "evidence": [
     "/tmp/monolith/catalog/library.json (entry name=job-app-helix; domain=apex_cognitive_os; role=whole; status_detail=foundation_whole; desc='Job-app double helix control plane \u2014 pistons, spirals, multi-star launch campaign')",
     "/tmp/helix/Casey_Barton_JOB_APPLICATION_HELIX_TOWER_HARDENED_MASTERCLASS_2026-07-30/10_RELEASE_RECEIPTS/REMOTE_REPOSITORY_PUSH_RECEIPT.json (repository GlacierEQ/job-app-helix)",

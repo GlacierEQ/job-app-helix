@@ -217,7 +217,7 @@ handoff:
     - Next wave targets: test parallelization (medium effort, dev velocity), consumer receipts (low effort, projection freshness)
 
 verification_receipts:
-  - "estate_owner_graph.json (t_a4098ff2 strategy) — canonical owner with measured head"
+  - "estate_owner_graph.json (t_a4098ff2 strategy) — mesh owner with measured head"
   - "ARCHITECTURE.md v2.0 — all claims backed by hash-bound receipts"
   - "93 tests operational"
   - "Monolith sync receipt verified (4 catalogs)"

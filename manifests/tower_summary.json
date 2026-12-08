@@ -70,7 +70,7 @@
       "family": "xAI / Colossus",
       "worthy_rating": 9,
       "verification_status": "VERIFIED",
-      "canonical_role": "canonical head of 62-repo xAI/Colossus family",
+      "mesh_role": "mesh head of 62-repo xAI/Colossus family",
       "evidence": {
         "direct_gate_run": "30895011833",
         "direct_gate_tests_passed": 37,

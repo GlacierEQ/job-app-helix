@@ -1,6 +1,6 @@
 # Quality-Forward Development
 
-The Helix tree grows cumulatively. `main` remains the canonical system; branches are growth and source material. A branch is inspected against the tree, its beneficial elements are selectively transcribed, defects are repaired in context, and lineage is preserved.
+The Helix tree grows cumulatively. `main` remains the mesh system; branches are growth and source material. A branch is inspected against the tree, its beneficial elements are selectively transcribed, defects are repaired in context, and lineage is preserved.
 
 ## Default question
 

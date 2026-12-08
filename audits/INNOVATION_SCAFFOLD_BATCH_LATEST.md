@@ -38,7 +38,7 @@ Each repo is **DISCOVERED scaffold only** with `DEV_UP_INSTRUCTIONS.md` for impl
 | MotherDuck | `motherduck-local-cloud-query-passport` | Local-Cloud Query Passport | synthesized |
 | NASA | `nasa-command-authority-half-life` | Command Authority Half-Life | atlas_shard |
 | Nebius | `nebius-cluster-energy-admission` | Cluster Energy Admission | synthesized |
-| Oracle | `oracle-sovereign-data-boundary-gate` | Sovereign Data Boundary Gate | atlas_shard |
+| Oracle | `oracle-mesh-data-boundary-gate` | Mesh Data Boundary Gate | atlas_shard |
 | Palantir | `palantir-object-authority-matrix` | Object Authority Matrix | atlas_shard |
 | Pinecone | `pinecone-retrieval-outcome-optimizer` | Retrieval Outcome Optimizer | innovation_queue |
 | Qdrant | `qdrant-collection-quorum-guard` | Collection Quorum Guard | synthesized |

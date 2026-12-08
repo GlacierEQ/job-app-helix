@@ -1575,14 +1575,14 @@
       "has_solidify_record": true
     },
     {
-      "repository": "oracle-sovereign-data-boundary-gate",
-      "full_name": "GlacierEQ/oracle-sovereign-data-boundary-gate",
+      "repository": "oracle-mesh-data-boundary-gate",
+      "full_name": "GlacierEQ/oracle-mesh-data-boundary-gate",
       "family": "Oracle",
       "live_exact_name": true,
       "private": false,
       "archived": false,
       "updated_at": "2026-08-31T06:26:33Z",
-      "url": "https://github.com/GlacierEQ/oracle-sovereign-data-boundary-gate",
+      "url": "https://github.com/GlacierEQ/oracle-mesh-data-boundary-gate",
       "action": "ADVANCE_ENGINEERING",
       "sources": [
         "excellence_pack"

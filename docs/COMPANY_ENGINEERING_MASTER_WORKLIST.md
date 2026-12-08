@@ -284,7 +284,7 @@ This is the deduplicated union of the 225-repository unified deserving estate, t
 
 ### Oracle
 
-- [ ] GlacierEQ/oracle-sovereign-data-boundary-gate — LIVE
+- [ ] GlacierEQ/oracle-mesh-data-boundary-gate — LIVE
 
 ### Palantir
 

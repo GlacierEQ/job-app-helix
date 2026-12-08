@@ -5,7 +5,7 @@
   "policy": "stop_hallucination_not_progress",
   "capability_federation": {
     "activated_skills": [
-      {"id": "apex-sovereign-supreme", "role": "master orchestrator (bootup/connectors/device/runtime)", "entry": "scripts/bootup_runner.py", "status": "ACTIVE_ONLINE"},
+      {"id": "apex-mesh-orchestrator", "role": "mesh orchestrator (bootup/connectors/device/runtime)", "entry": "scripts/bootup_runner.py", "status": "ACTIVE_ONLINE"},
       {"id": "apex-command-core", "role": "mission control + agent modes", "entry": "apex_command.py", "status": "ACTIVE"},
       {"id": "apex-execution-modes", "role": "execution/role/composite mode engine", "entry": "agent_modes.json", "status": "ACTIVE"},
       {"id": "apex-specialist-registry", "role": "dynamic capability federation (this skill)", "entry": "apex_specialist.py", "status": "ACTIVE"},

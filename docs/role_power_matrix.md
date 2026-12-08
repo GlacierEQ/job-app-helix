@@ -63,7 +63,7 @@ The mesh has four tiers. A tier is not a ranking; it is a **role**. Tiers descri
 
 | Repo | Family | Worthy | Verification | Role | Key Evidence |
 |---|---|---:|---|---|---|
-| **xai-colossus-cooling** | xAI / Colossus | 9 | **VERIFIED** | Thermal management for Colossus-class AI compute; canonical head of the 62-repo xAI family; first of five domains to cross a bounded executable promotion gate | 37 tests, run `30895011833`, artifact `8886632264`; reusable CI run `30895011023` |
+| **xai-colossus-cooling** | xAI / Colossus | 9 | **VERIFIED** | Thermal management for Colossus-class AI compute; mesh head of the 62-repo xAI family; first of five domains to cross a bounded executable promotion gate | 37 tests, run `30895011833`, artifact `8886632264`; reusable CI run `30895011023` |
 | **xai-colossus-servers** | xAI / Colossus | 8 | **VERIFIED** | Bounded rack-placement planner (first-fit-decreasing with preferred-rack); explicit unplaced-reason reporting; no external mutation | 20 tests, run `30897116390`, artifact `8887480269`; deterministic scenario `9917ef6c…` |
 | **xai-colossus-energy-omega** | xAI / Colossus | 8 | **VERIFIED** | Omega-side load-shed controller in the Colossus energy pair; selects and sheds prioritized workloads until a megawatt deficit is met | Pinned `7919943e…`; 16-test family gate run `30896081128`; 3.6 MW deficit met by shedding 20.0 MW batch-training; artifact `8887063327` |
 | **xai-colossus-2** | xAI / Colossus | 7 | **PARTIAL** | Whole-system portfolio hub for Colossus-scale compute; `worked_solidified` + completed issue-contract proof | catalog: `wholes`, `worked_solidified`; no standalone CI receipt (honest limit) |

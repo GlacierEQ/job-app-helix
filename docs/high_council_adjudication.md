@@ -24,12 +24,12 @@
 - Verdict: **PRESERVE as catalog classification errors.** Flag for correction in repo fact cards. No impact on portfolio claim (rated honestly low already).
 
 **C4 — Pro-Colossus / Pro-xAI status**
-- Finding: canonicalization XAI-004 classifies them as strategy/registry hubs, not verified runtimes.
+- Finding: mesh-ization XAI-004 classifies them as strategy/registry hubs, not verified runtimes.
 - Verdict: **CONSISTENT.** Agents already downgraded + capped at worthy 5. No further action.
 
 **C5 — 19 xai-aeon777-* empty stubs**
 - Finding: empty-desc catalogued_unclassified, no code/test, yet counted in 62 xAI memberships.
-- Verdict: **PRESERVE as historical/cross-company.** Excluded from worthy ratings; flagged for consolidation into canonical xai-colossus-*. Not a false claim.
+- Verdict: **PRESERVE as historical/cross-company.** Excluded from worthy ratings; flagged for consolidation into mesh xai-colossus-*. Not a false claim.
 
 ## Final verdict
 **No blocking contradiction.** All five are either resolved (C1, C2) or preserved-with-flag (C3, C4, C5). The portfolio claim set remains honest: 8 VERIFIED anchors + PARTIAL long-tail + explicitly-capped low-rated stubs.
@@ -37,4 +37,4 @@
 ## Next (resumable)
 - Regenerate public tower surface from unified 225 on shell-enabled host.
 - Correct C3 catalog misclassifications in fact cards.
-- Consolidate C5 aeon777-* into canonical cooling/energy/servers.
+- Consolidate C5 aeon777-* into mesh cooling/energy/servers.

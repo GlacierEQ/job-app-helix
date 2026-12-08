@@ -132,7 +132,7 @@
 | enterprise guardrails and provenance | [`adobe-creative-provenance-gate`](https://github.com/GlacierEQ/adobe-creative-provenance-gate) | GitHub head tree `c3e36efdfd10` | README/tree inspected (13 code paths; tests not run) |
 | enterprise guardrails and provenance | [`glean-enterprise-search-claim-fence`](https://github.com/GlacierEQ/glean-enterprise-search-claim-fence) | GitHub head tree `e2d79b040535` | README/tree inspected (10 code paths; tests not run) |
 | enterprise guardrails and provenance | [`ibm-governed-tool-catalog`](https://github.com/GlacierEQ/ibm-governed-tool-catalog) | GitHub head tree `cac7e6a00ae1` | README/tree inspected (13 code paths; tests not run) |
-| enterprise guardrails and provenance | [`oracle-sovereign-data-boundary-gate`](https://github.com/GlacierEQ/oracle-sovereign-data-boundary-gate) | GitHub head tree `027c14dee820` | README/tree inspected (11 code paths; tests not run) |
+| enterprise guardrails and provenance | [`oracle-mesh-data-boundary-gate`](https://github.com/GlacierEQ/oracle-mesh-data-boundary-gate) | GitHub head tree `027c14dee820` | README/tree inspected (11 code paths; tests not run) |
 | enterprise guardrails and provenance | [`salesforce-crm-action-authority`](https://github.com/GlacierEQ/salesforce-crm-action-authority) | GitHub head tree `a0819bd2a1fb` | README/tree inspected (11 code paths; tests not run) |
 | decision engines and optimization | [`megamind`](https://github.com/GlacierEQ/megamind) | Casey head `ce8f255031` | `decision_intelligence.py`, `test_strategy_tournament.py` inspected; not executed |
 | agent memory and MCP interoperability | [`mega-skills`](https://github.com/GlacierEQ/mega-skills) | Casey/GlacierEQ head `777dd549c` | `mem_archive_mcp.py` and `test_bridge.py` inspected; vendored catalog excluded from original-work claim |
@@ -184,6 +184,6 @@ Selected repository source and test contracts were read at these current GitHub 
 
 ## Next verification
 
-- The refreshed 1,451-identity GlacierEQ owner enumeration is complete at metadata level; the separately dated six-identity organization snapshot was not refreshed. Maintain the 385-project role register and review source/test evidence before claim promotion; the legacy `grok-build` pointer remains visibility-unconfirmed. Reconcile by canonical owner/repo identity, preserving non-matches as unconfirmed rather than deleting them.
+- The refreshed 1,451-identity GlacierEQ owner enumeration is complete at metadata level; the separately dated six-identity organization snapshot was not refreshed. Maintain the 385-project role register and review source/test evidence before claim promotion; the legacy `grok-build` pointer remains visibility-unconfirmed. Reconcile by mesh owner/repo identity, preserving non-matches as unconfirmed rather than deleting them.
 - For each candidate promoted into recruiter claims, inspect source/test contracts at exact revision, run safe local tests where practical, and capture runnable receipt + known limit. README text alone is not execution proof.
 - Keep the full private/operator register available for role strategy while exposing only source-supported public evidence in application materials.
