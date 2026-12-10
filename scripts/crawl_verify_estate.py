@@ -71,6 +71,7 @@ def git_status(path: Path) -> dict[str, Any]:
             ["git", "-C", str(path), "status", "--porcelain=v1", "--untracked-files=all"],
             capture_output=True,
             text=True,
+            errors="surrogateescape",
             timeout=10,
         )
         lines = [line for line in result.stdout.splitlines() if line.strip()]

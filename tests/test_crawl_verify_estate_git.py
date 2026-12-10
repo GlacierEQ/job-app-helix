@@ -1,14 +1,20 @@
 """Exercise estate-crawler Git checks against actual temporary repositories."""
 
 import importlib.util
+import json
+import os
 import subprocess
+import sys
 from pathlib import Path
 
 import pytest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "crawl_verify_estate.py"
+if not SCRIPT.is_file():
+    raise FileNotFoundError(f"Required estate crawler is missing: {SCRIPT}")
 SPEC = importlib.util.spec_from_file_location("crawl_verify_estate", SCRIPT)
-assert SPEC is not None and SPEC.loader is not None
+if SPEC is None or SPEC.loader is None:
+    raise ImportError(f"Cannot load required estate crawler: {SCRIPT}")
 crawler = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(crawler)
 
@@ -19,17 +25,20 @@ def git(path, *args):
     ).stdout.strip()
 
 
-@pytest.fixture
-def repo(tmp_path):
-    path = tmp_path / "source"
+def init_repo(path):
     path.mkdir()
     git(path, "init", "-q")
     git(path, "config", "user.name", "Test")
     git(path, "config", "user.email", "test@example.invalid")
     (path / "tracked.txt").write_text("original\n")
     git(path, "add", "tracked.txt")
-    git(path, "commit", "-qm", "initial")
+    git(path, "commit", "--no-gpg-sign", "-qm", "initial")
     return path
+
+
+@pytest.fixture
+def repo(tmp_path):
+    return init_repo(tmp_path / "source")
 
 
 def test_clean(repo):
@@ -87,3 +96,26 @@ def test_empty_repository(tmp_path):
     empty.mkdir()
     git(empty, "init", "-q")
     assert crawler.git_status(empty)["clean"] is True
+
+
+@pytest.mark.skipif(sys.platform != "linux", reason="requires a byte-preserving filesystem")
+def test_non_utf8_filename(repo):
+    git(repo, "config", "core.quotePath", "false")
+    name = b"invalid-\xff.txt"
+    fd = os.open(os.fsencode(repo) + b"/" + name, os.O_CREAT | os.O_WRONLY, 0o600)
+    os.close(fd)
+    result = crawler.git_status(repo)
+    assert result["clean"] is False
+    assert result["error"] is None
+    assert any(name in os.fsencode(line) for line in result["output"])
+    assert json.loads(json.dumps(result)) == result
+
+
+def test_repo_ignores_inherited_signing(tmp_path, monkeypatch):
+    config = tmp_path / "gitconfig"
+    config.write_text("[commit]\n    gpgsign = true\n[gpg]\n    program = /nonexistent-test-signer\n")
+    monkeypatch.setenv("GIT_CONFIG_GLOBAL", str(config))
+    monkeypatch.setenv("GIT_CONFIG_NOSYSTEM", "1")
+    path = init_repo(tmp_path / "signed-source")
+    assert git(path, "config", "--get", "commit.gpgsign") == "true"
+    assert crawler.git_status(path)["clean"] is True
