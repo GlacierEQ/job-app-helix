@@ -41,7 +41,7 @@ def discover_local_projects(
     found: list[dict[str, Any]] = []
     for name in workspace_names:
         local = projects_dir / name
-        if local.is_dir() and (local / ".git").is_dir():
+        if local.is_dir() and (local / ".git").exists():
             found.append(
                 {
                     "name": name,
@@ -68,12 +68,13 @@ def discover_local_projects(
 def git_status(path: Path) -> dict[str, Any]:
     try:
         result = subprocess.run(
-            ["git", "-C", str(path), "status", "--short", "--branch"],
+            ["git", "-C", str(path), "status", "--porcelain=v1", "--untracked-files=all"],
             capture_output=True,
             text=True,
+            errors="surrogateescape",
             timeout=10,
         )
-        lines = [l for l in result.stdout.splitlines() if l.strip()]
+        lines = [line for line in result.stdout.splitlines() if line.strip()]
         return {
             "clean": result.returncode == 0 and not lines,
             "output": lines[:10],
